@@ -8,9 +8,9 @@
   },
   "generated": "2026-12-28",
   "counts": {
-    "total": 136,
+    "total": 137,
     "lifecycle": 128,
-    "field": 8
+    "field": 9
   },
   "how_to_read": "One entry per skill. stage is where it sits in the pipeline; input is what it needs to start; hands is the artefact the next stage consumes; cannot is the boundary, stated so a router does not use it for the wrong job. Descriptions are the skill's own frontmatter; input, hands and cannot are written by hand because the frontmatter does not carry them.",
   "stages": [
@@ -1190,6 +1190,15 @@
       "cannot": "does not settle which derivation is right when they disagree"
     },
     {
+      "name": "lean-check",
+      "path": "skills/lean-check",
+      "stage": "domain",
+      "what": "Formalize a self-authored lemma or theorem in Lean 4/mathlib and require a clean `lake build` without `sorry`. Use when the mathematical claim can be stated faithfully and machine-checked. For numerical falsification or symbolic algebra, use $numerical-check or $symbolic-check.",
+      "input": "Lean code accompanying a paper",
+      "hands": "a checked Lean build with errors located",
+      "cannot": "does not write the proof"
+    },
+    {
       "name": "lean4",
       "path": "skills/lean4",
       "stage": "domain",
@@ -1283,6 +1292,7 @@
       "commit": "1718155d1510",
       "licence": "MIT",
       "skills": [
+        "lean-check",
         "math-proof",
         "numerical-check",
         "proof-readability",

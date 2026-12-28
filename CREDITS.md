@@ -4,7 +4,7 @@ Everything in `skills/` is either third-party open-source work copied in unchang
 
 Pinned 2026-12-28. Machine-readable version: `upstream.lock`.
 
-**143 vendored skills from 36 repositories, plus 21 skills written here.** 8 of the vendored skills are the field layer added for this area, from `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e`; `cameronfreer/lean4-skills` at `3f913c66251b`; `fkguo/nullius` at `3188486f1eaf`; `flonat/flonat-research` at `1718155d1510`. The review panel additionally runs 3 vendored engines from `OIerYangJZ/Science-Skill`, listed with the shared material at the end of the table.
+**144 vendored skills from 36 repositories, plus 21 skills written here.** 9 of the vendored skills are the field layer added for this area, from `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e`; `cameronfreer/lean4-skills` at `3f913c66251b`; `fkguo/nullius` at `3188486f1eaf`; `flonat/flonat-research` at `1718155d1510`. The review panel additionally runs 3 vendored engines from `OIerYangJZ/Science-Skill`, listed with the shared material at the end of the table.
 
 ## Vendored skills and shared material
 | Path | Repository | Path in that repo | Commit | Licence | Checked |
@@ -64,6 +64,7 @@ Pinned 2026-12-28. Machine-readable version: `upstream.lock`.
 | `skills/latex-posters` | `K-Dense-AI/scientific-agent-skills` | `skills/latex-posters` | `e4e38c16181e` | MIT | 2026-12-28 |
 | `skills/latex-tables` | `sokolmarek/researcher` | `skills/latex-tables` | `e4ddbf4eb8a9` | MIT | 2026-12-28 |
 | `skills/launch` | `fcakyon/labrat` | `plugin/skills/launch` | `64aeccabc842` | MIT | 2026-12-28 |
+| `skills/lean-check` | `flonat/flonat-research` | `skills/lean-check` | `1718155d1510` | MIT | 2026-12-28 |
 | `skills/lean4` | `cameronfreer/lean4-skills` | `plugins/lean4/skills/lean4` | `3f913c66251b` | MIT | 2026-12-28 |
 | `skills/literature-research` | `fcakyon/labrat` | `plugin/skills/literature-research` | `64aeccabc842` | MIT | 2026-12-28 |
 | `skills/literature-review` | `K-Dense-AI/scientific-agent-skills` | `skills/literature-review` | `e4e38c16181e` | MIT | 2026-12-28 |

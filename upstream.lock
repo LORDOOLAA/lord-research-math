@@ -620,6 +620,9 @@ flonat/flonat-research @ 1718155d1510:
   licence: MIT
   checked: 2026-12-28
   skills:
+    - vendored: skills/lean-check
+      path: skills/lean-check
+      files: 3
     - vendored: skills/math-proof
       path: skills/math-proof
       files: 3

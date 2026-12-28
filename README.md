@@ -4,7 +4,7 @@ The full research lifecycle plus the skills a mathematics paper runs on: symboli
 
 For A project whose output is a theorem, a proof, a derivation or a counterexample: a pure or applied mathematics paper, a theory chapter, a formalisation, a methods paper built on a derivation.
 
-This repository is self-contained: 8 field skills plus 128 lifecycle skills, all in `skills/`. It carries the shared pipeline at core commit `d67fd6b` (d67fd6b866dce621627515ed32f5d143d8ca2208).
+This repository is self-contained: 9 field skills plus 128 lifecycle skills, all in `skills/`. It carries the shared pipeline at core commit `d67fd6b` (d67fd6b866dce621627515ed32f5d143d8ca2208).
 
 ## Start
 
@@ -25,11 +25,12 @@ Then follow the route it prints. If you already have a research question, ideati
 - Re-derivation and verification: `derivation-verify`, `verify-math`, `proof-readability`.
 - The core's `proof-derivation-forensics` audits a derivation line by line and is the natural checker beside all of the above.
 
-## Field skills in this repository (8)
+## Field skills in this repository (9)
 
 | Skill | What it does |
 |---|---|
 | `derivation-verify` | Verify a formula, identity, bound, sign or branch choice before relying on it. For literature reproduction, compare an independent derivation with... |
+| `lean-check` | Formalize a self-authored lemma or theorem in Lean 4/mathlib and require a clean `lake build` without `sorry`. Use when the mathematical claim can be... |
 | `lean4` | Use when editing .lean files, debugging Lean 4 builds (type mismatch, sorry, failed to synthesize instance, axiom warnings, lake build errors),... |
 | `math-proof` | Write clear, detailed mathematical proofs for academic papers. Use when |
 | `numerical-check` | Numerically stress-test a self-authored mathematical claim over its parameter space to seek counterexamples or characterize violations. Use when... |
@@ -50,6 +51,6 @@ Mathematics changes the pipeline most at the analysis and review stages. There i
 
 ## Licence
 
-MIT for the pipeline and for everything written for this repository (`LICENSE`, Copyright 2026 Adel Abbas). The vendored skills keep their own licences: 8 MIT for the 8 field skills, and MIT or Apache-2.0 for the lifecycle skills, each recorded in `CREDITS.md` and `upstream.lock`, with `ORIGIN.md` and `LICENSE-UPSTREAM` in every vendored folder. Nothing vendored has been modified.
+MIT for the pipeline and for everything written for this repository (`LICENSE`, Copyright 2026 Adel Abbas). The vendored skills keep their own licences: 9 MIT for the 9 field skills, and MIT or Apache-2.0 for the lifecycle skills, each recorded in `CREDITS.md` and `upstream.lock`, with `ORIGIN.md` and `LICENSE-UPSTREAM` in every vendored folder. Nothing vendored has been modified.
 
 Changes to this repository are listed in `CHANGELOG.md`.
