@@ -4,7 +4,7 @@ Nine agent skills for a mathematics paper, on top of the shared research pipelin
 
 It is for work whose output is a theorem, a derivation, a bound or a counterexample: a pure or applied mathematics paper, a theory chapter, a formalisation. A referee reads the definitions before the results, so this pipeline is weighted towards checking the statement and each step rather than towards running experiments.
 
-The nine field skills below are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `6bd840f` (6bd840fde447b20462e405770abaa3dce3d43a3a).
+The nine field skills below are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `c739830` (c739830af0f44ce207617595c071aff4bb3f505c).
 
 ## Start
 
