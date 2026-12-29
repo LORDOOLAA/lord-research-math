@@ -33,7 +33,7 @@ Then follow the route it prints. If you already have a research question, ideati
 |---|---|
 | `derivation-verify` | Verify a formula, identity, bound, sign or branch choice before relying on it. |
 | `lean-check` | Formalize a self-authored lemma or theorem in Lean 4/mathlib and require a clean `lake build` without `sorry`. |
-| `lean4` | Use when editing .lean files, debugging Lean 4 builds (type mismatch, sorry, failed to synthesize instance, axiom warnings, lake build errors), searching mathlib for lemmas, formalizing mathematics in Lean, finding a ... |
+| `lean4` | Writes and debugs Lean 4 proofs against mathlib, from a failed build to a checked theorem. |
 | `math-proof` | Write clear, detailed mathematical proofs for academic papers. |
 | `numerical-check` | Numerically stress-test a self-authored mathematical claim over its parameter space to seek counterexamples or characterize violations. |
 | `proof-readability` | Improve the exposition and readability of a mathematical proof already verified as correct without changing its mathematics. |
