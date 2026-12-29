@@ -298,6 +298,15 @@ pedrohcgs/claude-code-my-workflow:
       path: .claude/skills/stata-replication
       files: 2
 
+    - vendored: skills/audit-reproducibility
+      path: .claude/skills/audit-reproducibility
+      files: 4
+    - vendored: skills/review-paper
+      path: .claude/skills/review-paper
+      files: 1
+    - vendored: skills/capture-environment
+      path: .claude/skills/capture-environment
+      files: 1
 poemswe/co-researcher:
   commit: a26f273b7eea68d9a05d3b93635f11b6314608a4
   licence: MIT
@@ -419,6 +428,12 @@ fkguo/nullius:
       path: skills/idea-posterior
       files: 44
 
+    - vendored: skills/numerical-reliability-gate
+      path: skills/numerical-reliability-gate
+      files: 7
+    - vendored: skills/review-swarm
+      path: skills/review-swarm
+      files: 59
 mronkko/claude-academic-research:
   commit: 9f4c4c1b892b67205feb8cecb5b29f3a4aa12146
   licence: MIT
@@ -639,3 +654,20 @@ flonat/flonat-research @ 1718155d1510:
       path: skills/verify-math
       files: 4
 
+cameronfreer/lean4-skills:
+  commit: 3f913c66251b
+  licence: MIT
+  checked: 2026-12-29
+  skills:
+    - vendored: commands/review.md
+      path: plugins/lean4/commands/review.md
+      files: 1
+    - vendored: commands/checkpoint.md
+      path: plugins/lean4/commands/checkpoint.md
+      files: 1
+    - vendored: commands/diagnose.md
+      path: plugins/lean4/commands/diagnose.md
+      files: 1
+    - vendored: INSTALLATION.md
+      path: INSTALLATION.md
+      files: 1

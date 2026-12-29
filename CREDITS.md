@@ -4,7 +4,7 @@ Everything in `skills/` is either third-party open-source work copied in unchang
 
 Pinned 2026-12-28. Machine-readable version: `upstream.lock`.
 
-**144 vendored skills from 36 repositories, plus 24 skills written here.** 9 of the vendored skills are the field layer added for this area, from `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e`; `cameronfreer/lean4-skills` at `3f913c66251b`; `fkguo/nullius` at `3188486f1eaf`; `flonat/flonat-research` at `1718155d1510`. The review panel additionally runs 3 vendored engines from `OIerYangJZ/Science-Skill`, listed with the shared material at the end of the table.
+**149 vendored skills from 36 repositories, plus 24 skills written here.** 9 of the vendored skills are the field layer added for this area, from `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e`; `cameronfreer/lean4-skills` at `3f913c66251b`; `fkguo/nullius` at `3188486f1eaf`; `flonat/flonat-research` at `1718155d1510`. The review panel additionally runs 3 vendored engines from `OIerYangJZ/Science-Skill`, listed with the shared material at the end of the table.
 
 ## Vendored skills and shared material
 | Path | Repository | Path in that repo | Commit | Licence | Checked |
@@ -172,6 +172,11 @@ These are original to this repository. Each says so at the top of its `SKILL.md`
 | `skills/review-panel/07-citation-reviewer` | Review panel seat |
 | `skills/review-panel/08-writing-reviewer` | Review panel seat |
 | `skills/review-panel/09-decision` | Review panel seat |
+| `skills/audit-reproducibility` | `pedrohcgs/claude-code-my-workflow` | `.claude/skills/audit-reproducibility` | `fe7077463c06` | MIT | 2026-12-29 |
+| `skills/review-paper` | `pedrohcgs/claude-code-my-workflow` | `.claude/skills/review-paper` | `fe7077463c06` | MIT | 2026-12-29 |
+| `skills/capture-environment` | `pedrohcgs/claude-code-my-workflow` | `.claude/skills/capture-environment` | `fe7077463c06` | MIT | 2026-12-29 |
+| `skills/numerical-reliability-gate` | `fkguo/nullius` | `skills/numerical-reliability-gate` | `3188486f1eaf` | MIT | 2026-12-29 |
+| `skills/review-swarm` | `fkguo/nullius` | `skills/review-swarm` | `3188486f1eaf` | MIT | 2026-12-29 |
 
 ## What the licences require
 
@@ -270,3 +275,16 @@ Field-agnostic, and already covered by a lifecycle skill:
 - `Marazii/research-co-pilot` at `f824e6c1a7d243c5b6efa0765f302fc68a7e5ae8` (MIT, 5 path(s))
 - `adhiprib/citation-validator-prib` at `27215cfd68c2aee4642d33dc0182df7783c508a2` (MIT, 1 path(s))
 - `OIerYangJZ/Science-Skill` at `2c18a80efc42adfaa77341da6735c379950b2c2e` (MIT, 8 path(s))
+
+## Files vendored outside `skills/`
+
+Files a skill tells the operator to read, carried verbatim because the skill is not usable without them.
+
+| File here | Upstream | Path upstream | Commit | Licence | Vendored |
+|---|---|---|---|---|---|
+| `commands/review.md` | `cameronfreer/lean4-skills` | `plugins/lean4/commands/review.md` | `3f913c66251b` | MIT (`licenses/lean4-skills.txt`) | 2026-12-29 |
+| `commands/checkpoint.md` | `cameronfreer/lean4-skills` | `plugins/lean4/commands/checkpoint.md` | `3f913c66251b` | MIT (`licenses/lean4-skills.txt`) | 2026-12-29 |
+| `commands/diagnose.md` | `cameronfreer/lean4-skills` | `plugins/lean4/commands/diagnose.md` | `3f913c66251b` | MIT (`licenses/lean4-skills.txt`) | 2026-12-29 |
+| `INSTALLATION.md` | `cameronfreer/lean4-skills` | `INSTALLATION.md` | `3f913c66251b` | MIT (`licenses/lean4-skills.txt`) | 2026-12-29 |
+
+`INSTALLATION.md` sits at the root because `commands/diagnose.md` links it there.
